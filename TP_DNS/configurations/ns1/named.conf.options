@@ -1,0 +1,27 @@
+acl "reseau_local" {
+    127.0.0.1;
+    192.168.35.0/24;
+};
+
+options {
+    directory "/var/cache/bind";
+
+    version "none";
+
+    recursion yes;
+    allow-query { reseau_local; };
+    allow-recursion { reseau_local; };
+    allow-query-cache { reseau_local; };
+
+    forwarders {
+        1.1.1.1;
+        8.8.8.8;
+    };
+
+    forward only;
+
+    listen-on { 127.0.0.1; 192.168.35.10; };
+    listen-on-v6 { none; };
+
+    dnssec-validation auto;
+};

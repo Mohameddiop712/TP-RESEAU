@@ -1,0 +1,7 @@
+Link 3 (enp0s8)
+    Current Scopes: DNS
+         Protocols: +DefaultRoute -LLMNR -mDNS -DNSOverTLS DNSSEC=no/unsupported
+Current DNS Server: 192.168.35.10
+       DNS Servers: 192.168.35.10 192.168.35.11
+        DNS Domain: groupe35.lab
+     Default Route: yes

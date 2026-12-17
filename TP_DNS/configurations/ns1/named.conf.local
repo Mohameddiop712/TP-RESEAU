@@ -1,0 +1,19 @@
+include "/etc/bind/tsig.key";
+
+zone "groupe35.lab" {
+    type master;
+    file "/etc/bind/db.groupe35.lab";
+
+    allow-transfer { key "transfert-g35"; };
+    also-notify { 192.168.35.11; };
+    notify yes;
+};
+
+zone "35.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/db.192.168.35";
+
+    allow-transfer { key "transfert-g35"; };
+    also-notify { 192.168.35.11; };
+    notify yes;
+};

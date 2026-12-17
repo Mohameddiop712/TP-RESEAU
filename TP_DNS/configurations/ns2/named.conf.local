@@ -1,0 +1,19 @@
+include "/etc/bind/tsig.key";
+
+server 192.168.35.10 {
+    keys { "transfert-g35"; };
+};
+
+zone "groupe35.lab" {
+    type slave;
+    masters { 192.168.35.10; };
+    allow-transfer { none; };
+    file "/var/cache/bind/db.groupe35.lab";
+};
+
+zone "35.168.192.in-addr.arpa" {
+    type slave;
+    masters { 192.168.35.10; };
+    allow-transfer { none; };
+    file "/var/cache/bind/db.192.168.35";
+};

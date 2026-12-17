@@ -1,0 +1,3 @@
+#!/bin/sh
+xterm -fa "Nimbus Mono PS" -fs 13 -geometry 100x28+60+60 -e bash -c 'hostname; ip -br -4 a; exec bash' &
+exec openbox

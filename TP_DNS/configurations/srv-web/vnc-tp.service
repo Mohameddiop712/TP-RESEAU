@@ -1,0 +1,13 @@
+[Unit]
+Description=TigerVNC :1 (localhost uniquement) - TP groupe 35
+After=network.target
+
+[Service]
+User=mohamed
+WorkingDirectory=/home/mohamed
+ExecStart=/usr/bin/tigervncserver :1 -fg -localhost yes -geometry 1280x720 -depth 24 -SecurityTypes VncAuth -xstartup /home/mohamed/.config/tigervnc/xstartup
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

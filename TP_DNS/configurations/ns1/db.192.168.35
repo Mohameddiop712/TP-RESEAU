@@ -1,0 +1,16 @@
+$TTL 86400
+@   IN  SOA ns1.groupe35.lab. admin.groupe35.lab. (
+        2026121604
+        3600
+        1800
+        604800
+        86400
+)
+
+@       IN  NS      ns1.groupe35.lab.
+@       IN  NS      ns2.groupe35.lab.
+
+5       IN  PTR     dhcp.groupe35.lab.
+10      IN  PTR     ns1.groupe35.lab.
+11      IN  PTR     ns2.groupe35.lab.
+20      IN  PTR     srv-web.groupe35.lab.

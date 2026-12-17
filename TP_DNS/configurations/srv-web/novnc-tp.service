@@ -1,0 +1,13 @@
+[Unit]
+Description=noVNC/websockify 6080 vers localhost:5901 - TP groupe 35
+Wants=network-online.target
+After=network-online.target vnc-tp.service
+
+[Service]
+User=mohamed
+ExecStart=/usr/bin/websockify --web /usr/share/novnc 192.168.35.20:6080 localhost:5901
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

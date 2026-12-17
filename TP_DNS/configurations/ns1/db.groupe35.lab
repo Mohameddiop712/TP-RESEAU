@@ -1,0 +1,25 @@
+$TTL 86400
+@   IN  SOA ns1.groupe35.lab. admin.groupe35.lab. (
+        2026121605
+        3600
+        1800
+        604800
+        86400
+)
+
+@       IN  NS      ns1.groupe35.lab.
+@       IN  NS      ns2.groupe35.lab.
+
+ns1     IN  A       192.168.35.10
+ns2     IN  A       192.168.35.11
+dhcp    IN  A       192.168.35.5
+srv-web IN  A       192.168.35.20
+client1 IN  A       192.168.35.100
+
+ssh     IN  CNAME   srv-web.groupe35.lab.
+novnc   IN  CNAME   srv-web.groupe35.lab.
+
+@       IN  MX 10   mail.groupe35.lab.
+mail    IN  A       192.168.35.20
+
+@       IN  TXT     "TP DNS groupe 35"
